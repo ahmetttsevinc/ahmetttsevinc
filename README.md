@@ -4,7 +4,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with +3 years of hands-on experience in Quality Assurance. 
+I'm a Software Engineer with +4 years of hands-on experience in Quality Assurance. 
 
 ### 🛠️ Technical Skills
 - **Programming**: Java, JavaScript, Typescript, C#, Python
