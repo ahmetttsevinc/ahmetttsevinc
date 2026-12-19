@@ -4,13 +4,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with +4 years of hands-on experience in Quality Assurance. 
+I'm a Software Engineer with +4 years of hands-on experience.
 
 ### 🛠️ Technical Skills
 - **Programming**: Java, JavaScript, Typescript, C#, Python
 
 ### 🌱 Currently
-- Working as a Software Engineer in Test at Intradyn
+- Working as a Software Development Engineer in Test at Intradyn
 
 ### 📫 How to reach me
 - LinkedIn: [ahmetttsevinc](https://www.linkedin.com/in/ahmetttsevinc/)
